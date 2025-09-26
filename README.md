@@ -36,11 +36,11 @@ optimization-algorithms-toolkit/
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/<your-username>/optimization-algorithms-toolkit.git
+    git clone https://github.com/Anibalrojo/optimization-algorithms-toolkit
     cd optimization-algorithms-toolkit
     ```
 
-2.  (Optional but recommended) Create and activate a virtual environment:
+2.  Create and activate a virtual environment:
     ```bash
     python -m venv venv
     # On Windows
